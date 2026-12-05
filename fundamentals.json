@@ -1,6 +1,6 @@
 {
  "_說明": "法說會與產品比重，人工整理並附來源。key 為股票代號。",
- "updated": "2026-11-17",
+ "updated": "2026-12-05",
  "items": {
   "2330": {
    "conference": {
@@ -297,7 +297,7 @@
    },
    "mix_period": null,
    "product_mix": [],
-   "mix_note": "公司未揭露完整產品比重。法說會表示明年（2027）整體伺服器營收占比上看 85%～90%、筆電占比將首度降至個位數；報導另稱 2026 全年 AI 伺服器占比有望達 60%～65%。以上皆為展望，非 Q3 實際比重。",
+   "mix_note": "公司未揭露完整產品比重。法說會摘要稱 2026 前三季伺服器業務占總營收已突破 80%，其中 AI 伺服器約占伺服器的 75%～80%；Q3 筆電出貨 960 萬台（季減 17%）。展望：明年（2027）整體伺服器營收占比上看 85%～90%、筆電占比將首度降至個位數；報導另稱 2026 全年 AI 伺服器占比有望達 60%～65%。",
    "sources": [
     {
      "title": "鉅亨網 廣達法說",
@@ -306,6 +306,10 @@
     {
      "title": "經濟日報 廣達法說會",
      "url": "https://money.udn.com/money/story/5612/9872557"
+    },
+    {
+     "title": "富果研究 廣達法說",
+     "url": "https://blog.fugle.tw/post/earnings-call-2382-2026-11-11"
     }
    ]
   },
@@ -440,18 +444,22 @@
    },
    "mix_period": null,
    "product_mix": [],
-   "mix_note": "未查到公司揭露的最新產品比重（11/17 再查，Q3 財報報導僅有毛利率等獲利數字）。",
+   "mix_note": "未查到公司揭露的最新產品比重（12/5 再查）。11/18 MSI AI Forum 總經理表示 2026 年非 PC 業務占營收比重可望超過 10%（展望，非實際比重）。",
    "sources": [
     {
      "title": "科技島 微星前三季",
      "url": "https://www.technice.com.tw/project/tech-frontline/330931/"
+    },
+    {
+     "title": "鉅亨網 微星非PC業務",
+     "url": "https://news.cnyes.com/news/id/6666353"
     }
    ]
   },
   "2353": {
    "conference": {
     "date": "2026-11-23",
-    "note": "花旗證券 Citi Taiwan Corporate Day（券商論壇，非公司自辦法說會）。Q3 財報已於 11/5 董事會通過"
+    "note": "花旗證券 Citi Taiwan Corporate Day（券商論壇，非公司自辦法說會，已舉行）。Q3 財報已於 11/5 董事會通過；下次法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・事業別",
    "product_mix": [
