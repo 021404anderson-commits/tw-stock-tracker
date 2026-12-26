@@ -1,11 +1,11 @@
 {
  "_說明": "法說會與產品比重，人工整理並附來源。key 為股票代號。",
- "updated": "2026-12-19",
+ "updated": "2026-12-26",
  "items": {
   "2330": {
    "conference": {
     "date": "2027-01-14",
-    "note": "Q4 法說會（預定，依聯合報 12/11 報導；尚待公司正式公告確認）。前次 Q3 法說會 2026-10-15"
+    "note": "Q4 法說會（公司 12/24 正式公告：1/14 14:00 台北文華東方酒店，公布 Q4 財報及 2027 Q1 展望）。前次 Q3 法說會 2026-10-15"
    },
    "mix_period": "2026 Q3・應用平台別",
    "product_mix": [
@@ -43,13 +43,17 @@
     {
      "title": "聯合報 台積電法說會前三件事（提及 1/14 法說會）",
      "url": "https://udn.com/news/story/7240/9935057"
+    },
+    {
+     "title": "Yahoo股市【公告】台積電115年第四季法人說明會將於116年1月14日召開",
+     "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8F%B0%E7%A9%8D%E9%9B%BB115%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E5%B0%87%E6%96%BC116%E5%B9%B41%E6%9C%8814%E6%97%A5%E5%8F%AC%E9%96%8B-081205865.html"
     }
    ]
   },
   "2303": {
    "conference": {
-    "date": "2026-10-28",
-    "note": "Q3 法說會（已舉行）。下次（Q4）法說會日期尚未公布"
+    "date": "2026-11-23",
+    "note": "花旗證券 2026 Taiwan Corporate Day（11/23–24，券商論壇，非公司自辦，已舉行）。前次公司自辦 Q3 法說會 2026-10-28；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・應用別",
    "product_mix": [
@@ -75,6 +79,10 @@
     {
      "title": "淘金脈絡 Q3 法說整理",
      "url": "https://vocus.cc/article/6ae29af2fd897800014c7150"
+    },
+    {
+     "title": "Yahoo股市 聯電11/23~11/24參加花旗證舉辦之法說會",
+     "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E9%9B%BB11-23-11-24%E5%8F%83%E5%8A%A0%E8%8A%B1%E6%97%97%E8%AD%89%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B3%95%E8%AA%AA%E6%9C%83-063100949.html"
     }
    ]
   },
@@ -140,8 +148,8 @@
   },
   "2337": {
    "conference": {
-    "date": "2026-10-27",
-    "note": "Q3 法說會（已舉行）。下次（Q4）法說會日期尚未公布"
+    "date": "2026-12-04",
+    "note": "中國信託證券「2026年第四季前瞻論壇」（券商論壇，非公司自辦，已舉行）。前次公司自辦 Q3 法說會 2026-10-27；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・產品別（母公司）",
    "product_mix": [
@@ -167,6 +175,10 @@
     {
      "title": "淘金脈絡 Q3 法說整理",
      "url": "https://vocus.cc/article/6ae13f24fd89780001b4bece"
+    },
+    {
+     "title": "Yahoo股市 旺宏12/4參加中國信託證舉辦之法說會",
+     "url": "https://tw.stock.yahoo.com/news/%E6%97%BA%E5%AE%8F12-4%E5%8F%83%E5%8A%A0%E4%B8%AD%E5%9C%8B%E4%BF%A1%E8%A8%97%E8%AD%89%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B3%95%E8%AA%AA%E6%9C%83-070300268.html"
     }
    ]
   },
@@ -200,8 +212,8 @@
   },
   "6510": {
    "conference": {
-    "date": "2026-10-28",
-    "note": "Q3 法說會（已舉行）。下次（Q4）法說會日期尚未公布"
+    "date": "2026-12-07",
+    "note": "野村證券 Nomura Taiwan Corporate Day 2026（12/7–10，新加坡與香港，券商海外論壇，非公司自辦，已舉行）。前次公司自辦 Q3 法說會 2026-10-28；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・產品別",
    "product_mix": [
@@ -223,13 +235,17 @@
     {
      "title": "淘金脈絡 Q3 法說整理",
      "url": "https://vocus.cc/article/6ae29d54fd897800014ce816"
+    },
+    {
+     "title": "Yahoo股市 精測12/7~10參加野村證舉辦之海外法說會",
+     "url": "https://tw.stock.yahoo.com/news/%E7%B2%BE%E6%B8%AC12-7-10%E5%8F%83%E5%8A%A0%E9%87%8E%E6%9D%91%E8%AD%89%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B5%B7%E5%A4%96%E6%B3%95%E8%AA%AA%E6%9C%83-072100702.html"
     }
    ]
   },
   "2327": {
    "conference": {
-    "date": "2026-10-29",
-    "note": "Q3 法說會（已舉行）。下次（Q4）法說會日期尚未公布"
+    "date": "2026-12-09",
+    "note": "凱基證券「2026年第四季凱基證券投資論壇」（券商論壇，非公司自辦，已舉行）。前次公司自辦 Q3 法說會 2026-10-29；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・產品別",
    "product_mix": [
@@ -263,13 +279,17 @@
     {
      "title": "淘金脈絡 Q3 法說整理",
      "url": "https://vocus.cc/article/6ae321a8fd897800012986f9"
+    },
+    {
+     "title": "Yahoo股市 國巨*12/9參加凱基證舉辦之法說會",
+     "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E5%B7%A8-12-9%E5%8F%83%E5%8A%A0%E5%87%B1%E5%9F%BA%E8%AD%89%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B3%95%E8%AA%AA%E6%9C%83-063800766.html"
     }
    ]
   },
   "2308": {
    "conference": {
-    "date": "2026-12-01",
-    "note": "元大證券法人說明會（券商論壇，說明 Q3 財報，非公司自辦，已舉行）。前次公司自辦 Q3 法說會 2026-10-29；下次（Q4）法說會日期尚未公布"
+    "date": "2026-12-04",
+    "note": "中信證券法人說明會（券商論壇，說明 Q3 財報，非公司自辦，已舉行；12/1 另參加元大證論壇）。前次公司自辦 Q3 法說會 2026-10-29；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・事業別",
    "product_mix": [
@@ -299,13 +319,17 @@
     {
      "title": "Yahoo股市 台達電12/1參加元大證舉辦之法說會",
      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E9%81%94%E9%9B%BB12-1%E5%8F%83%E5%8A%A0%E5%85%83%E5%A4%A7%E8%AD%89%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B3%95%E8%AA%AA%E6%9C%83-085900145.html"
+    },
+    {
+     "title": "Yahoo股市 台達電12/4參加中信證舉辦之法說會",
+     "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E9%81%94%E9%9B%BB12-4%E5%8F%83%E5%8A%A0%E4%B8%AD%E4%BF%A1%E8%AD%89%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B3%95%E8%AA%AA%E6%9C%83-211600032.html"
     }
    ]
   },
   "2382": {
    "conference": {
-    "date": "2026-11-11",
-    "note": "Q3 法說會（已舉行）。下次（Q4）法說會日期尚未公布"
+    "date": "2026-12-09",
+    "note": "凱基證券投資論壇（券商論壇，非公司自辦，已舉行；12/2 另參加元大論壇）。前次公司 Q3 法說會 2026-11-11；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": null,
    "product_mix": [],
@@ -322,6 +346,10 @@
     {
      "title": "富果研究 廣達法說",
      "url": "https://blog.fugle.tw/post/earnings-call-2382-2026-11-11"
+    },
+    {
+     "title": "ToAlpha 廣達法說會日期",
+     "url": "https://toalpha.tw/stock/2382/conference"
     }
    ]
   },
@@ -355,8 +383,8 @@
   },
   "2317": {
    "conference": {
-    "date": "2026-11-12",
-    "note": "Q3 法說會（已舉行）。下次（Q4）法說會日期尚未公布"
+    "date": "2026-12-11",
+    "note": "永豐投顧投資人說明會（券商論壇，非公司自辦，已舉行；12/3–12/11 另有 New Street、Goldman Sachs、Rothschild、Wolfe、群益金鼎等場次）。前次公司自辦 Q3 法說會 2026-11-12；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・產品類別",
    "product_mix": [
@@ -382,13 +410,17 @@
     {
      "title": "數位時代 鴻海法說",
      "url": "https://www.bnext.com.tw/article/93040/2026-foxconn--earnings-call-"
+    },
+    {
+     "title": "Yahoo股市 鴻海 公告本公司參與投資人說明會",
+     "url": "https://tw.stock.yahoo.com/news/%E9%B4%BB%E6%B5%B7-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%8F%83%E8%88%87%E6%8A%95%E8%B3%87%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-092900519.html"
     }
    ]
   },
   "2395": {
    "conference": {
-    "date": "2026-11-04",
-    "note": "Q3 法說會（已舉行）。下次（Q4）法說會日期尚未公布"
+    "date": "2026-12-02",
+    "note": "元大證券「2026第四季投資論壇」（券商論壇，說明 Q3 財報，非公司自辦，已舉行）。前次公司自辦 Q3 法說會 2026-11-04；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 前三季・事業群別",
    "product_mix": [
@@ -418,13 +450,17 @@
     {
      "title": "股感 Q3 法說會重點",
      "url": "https://www.stockfeel.com.tw/%E7%A0%94%E8%8F%AF-2395-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    },
+    {
+     "title": "MoneyDJ 研華12/2參加元大證舉辦之法說會",
+     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e18a8880-226b-4eb8-a813-a2119ccedf33"
     }
    ]
   },
   "2357": {
    "conference": {
-    "date": "2026-11-12",
-    "note": "Q3 法說會（已舉行）。下次（Q4）法說會日期尚未公布"
+    "date": "2026-12-16",
+    "note": "元大證券線上法人說明會（券商論壇，非公司自辦，已舉行）。前次公司自辦 Q3 法說會 2026-11-12；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・產品別",
    "product_mix": [
@@ -446,6 +482,10 @@
     {
      "title": "鉅亨網 華碩法說筆記",
      "url": "https://news.cnyes.com/news/id/6660660"
+    },
+    {
+     "title": "Yahoo股市【公告】華碩受邀參加元大證券舉辦之線上法人說明會",
+     "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E8%8F%AF%E7%A2%A9%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0%E5%85%83%E5%A4%A7%E8%AD%89%E5%88%B8%E8%88%89%E8%BE%A6%E4%B9%8B%E7%B7%9A%E4%B8%8A%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-232949744.html"
     }
    ]
   },
