@@ -220,9 +220,11 @@ def intraday():
         keys[("tse_" if s["market"] == "twse" else "otc_") + s["code"] + ".tw"] = s["code"]
     ctx = ssl.create_default_context()
     ctx.verify_flags &= ~ssl.VERIFY_X509_STRICT
-    req = urllib.request.Request(MIS + "|".join(keys), headers={"User-Agent": "Mozilla/5.0 tw-stock-tracker", "Referer": "https://mis.twse.com.tw/stock/index.jsp"})
-    with urllib.request.urlopen(req, timeout=30, context=ctx) as r:
-        msgs = json.loads(r.read().decode("utf-8")).get("msgArray") or []
+    msgs, ids = [], list(keys)
+    for i in range(0, len(ids), 40):  # 分批查詢，避免一次帶太多檔被官方拒絕
+        req = urllib.request.Request(MIS + "|".join(ids[i:i + 40]), headers={"User-Agent": "Mozilla/5.0 tw-stock-tracker", "Referer": "https://mis.twse.com.tw/stock/index.jsp"})
+        with urllib.request.urlopen(req, timeout=30, context=ctx) as r:
+            msgs += json.loads(r.read().decode("utf-8")).get("msgArray") or []
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8)))
     today = now.strftime("%Y-%m-%d")
     path = DATA / "intraday.json"
@@ -284,6 +286,12 @@ def main():
     inst = {}
     tab, _ = get(URLS["twse_inst"], table=True); inst.update(parse_twse_inst(tab, twse_codes))
     rows, _ = get(URLS["tpex_inst"]); inst.update(parse_tpex_inst(rows, tpex_codes))
+    # 官方法人報表只列當天有法人交易的個股；報表有抓到但沒列出的，代表法人買賣超為 0
+    for codes in (twse_codes, tpex_codes):
+        day = max((inst[c]["date"] for c in codes if c in inst and inst[c]["date"]), default=None)
+        if day:
+            for c in codes - inst.keys():
+                inst[c] = {"date": day, "foreign": 0, "trust": 0, "dealer": 0, "total": 0}
     for c, v in inst.items():
         if c in stocks and v.get("total") is not None:
             stocks[c]["inst"] = v
