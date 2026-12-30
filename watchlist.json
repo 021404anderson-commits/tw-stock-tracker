@@ -7,6 +7,8 @@
     {"code": "2330", "name": "台積電", "market": "twse", "group": "晶圓代工", "position": "上游｜晶圓代工龍頭，先進製程與 CoWoS 先進封裝"},
     {"code": "2303", "name": "聯電", "market": "twse", "group": "晶圓代工", "position": "上游｜成熟／特殊製程晶圓代工"},
     {"code": "2454", "name": "聯發科", "market": "twse", "group": "IC 設計", "position": "上游｜無晶圓廠 IC 設計（手機 SoC、ASIC、連網晶片）"},
+    {"code": "3443", "name": "創意", "market": "twse", "group": "IC 設計", "position": "上游｜ASIC 設計服務（客製化晶片），台積電轉投資"},
+    {"code": "3661", "name": "世芯-KY", "market": "twse", "group": "IC 設計", "position": "上游｜高效能運算（HPC／AI）ASIC 設計服務"},
     {"code": "2344", "name": "華邦電", "market": "twse", "group": "記憶體", "position": "上游｜利基型 DRAM 與 NOR/NAND Flash 製造"},
     {"code": "2337", "name": "旺宏", "market": "twse", "group": "記憶體", "position": "上游｜NOR Flash 與 ROM 製造"},
     {"code": "3711", "name": "日月光投控", "market": "twse", "group": "封測", "position": "中游｜封裝測試龍頭（含矽品）與 EMS"},
