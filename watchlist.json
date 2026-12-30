@@ -21,6 +21,8 @@
     {"code": "2382", "name": "廣達", "market": "twse", "group": "AI 伺服器 ODM", "position": "下游｜筆電與 AI 伺服器代工組裝"},
     {"code": "2324", "name": "仁寶", "market": "twse", "group": "AI 伺服器 ODM", "position": "下游｜筆電代工為主，拓展伺服器"},
     {"code": "2317", "name": "鴻海", "market": "twse", "group": "AI 伺服器 ODM", "position": "下游｜EMS 龍頭，消費電子與 AI 伺服器機櫃組裝"},
+    {"code": "2356", "name": "英業達", "market": "twse", "group": "AI 伺服器 ODM", "position": "下游｜伺服器與筆電代工組裝"},
+    {"code": "3231", "name": "緯創", "market": "twse", "group": "AI 伺服器 ODM", "position": "下游｜AI 伺服器與筆電代工組裝（子公司緯穎專攻雲端伺服器）"},
     {"code": "2395", "name": "研華", "market": "twse", "group": "邊緣 AI／AI PC", "position": "下游｜工業電腦與邊緣運算平台品牌"},
     {"code": "2357", "name": "華碩", "market": "twse", "group": "邊緣 AI／AI PC", "position": "下游｜PC／主機板／顯卡品牌，兼營 AI 伺服器"},
     {"code": "2377", "name": "微星", "market": "twse", "group": "邊緣 AI／AI PC", "position": "下游｜電競筆電、主機板、顯卡品牌"},
