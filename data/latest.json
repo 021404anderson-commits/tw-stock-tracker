@@ -1,6 +1,6 @@
 {
  "trade_date": "2026-12-31",
- "fetched_at": "2027-01-01T04:41:13+08:00",
+ "fetched_at": "2027-01-02T00:00:40+08:00",
  "indices": {
   "TAIEX": {
    "close": 38835.27,
@@ -10,8 +10,8 @@
   },
   "TPEX": {
    "close": 302.22,
-   "change": 2.26,
-   "pct": 0.75,
+   "change": null,
+   "pct": null,
    "date": "2026-12-31"
   }
  },
