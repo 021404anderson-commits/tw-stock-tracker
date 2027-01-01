@@ -1,6 +1,6 @@
 {
  "_說明": "法說會與產品比重，人工整理並附來源。key 為股票代號。",
- "updated": "2026-12-26",
+ "updated": "2027-01-01",
  "items": {
   "2330": {
    "conference": {
@@ -533,6 +533,1501 @@
     {
      "title": "阿股達 宏碁法說會場次",
      "url": "https://agdstock.club/iic/2353-%E5%AE%8F%E7%A2%81"
+    }
+   ]
+  },
+  "6182": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・摻雜類型",
+   "product_mix": [
+    {
+     "name": "重摻矽晶圓",
+     "pct": 67
+    },
+    {
+     "name": "輕摻矽晶圓",
+     "pct": 33
+    }
+   ],
+   "mix_note": "未揭露晶圓尺寸別比重。",
+   "sources": [
+    {
+     "title": "財報狗 合晶 12/9 法說會",
+     "url": "https://statementdog.com/analysis/6182/earnings-calls/583"
+    }
+   ]
+  },
+  "2379": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・PC／非 PC",
+   "product_mix": [
+    {
+     "name": "非 PC",
+     "pct": 70
+    },
+    {
+     "name": "PC",
+     "pct": 30
+    }
+   ],
+   "mix_note": "皆為約數。網通、車用等細項未揭露；高效能運算與邊緣 AI（含車用、機器人）約占高個位數百分比。",
+   "sources": [
+    {
+     "title": "股感 Q3 法說會重點",
+     "url": "https://www.stockfeel.com.tw/%E7%91%9E%E6%98%B1-2379-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    }
+   ]
+  },
+  "2388": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・事業別",
+   "product_mix": [
+    {
+     "name": "CPU",
+     "pct": 50
+    },
+    {
+     "name": "VLI",
+     "pct": 19
+    },
+    {
+     "name": "VIA NEXT",
+     "pct": 11
+    },
+    {
+     "name": "VIA Intelligent Solutions",
+     "pct": 11
+    },
+    {
+     "name": "其他",
+     "pct": 9
+    }
+   ],
+   "mix_note": null,
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-06",
+     "url": "https://blog.fugle.tw/post/earnings-call-2388-2026-11-06"
+    }
+   ]
+  },
+  "8054": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2025 Q3・產品別",
+   "product_mix": [
+    {
+     "name": "NRE 設計服務及 ASIC 晶圓",
+     "pct": 64
+    },
+    {
+     "name": "資訊及消費性週邊控制 IC",
+     "pct": 27
+    },
+    {
+     "name": "其他",
+     "pct": 9
+    }
+   ],
+   "mix_note": "資料較舊，未查到 2026 年比重。「其他」為餘額推算。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2025-12-22",
+     "url": "https://blog.fugle.tw/post/earnings-call-8054-2025-12-22"
+    }
+   ]
+  },
+  "6695": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2025 全年・應用別",
+   "product_mix": [
+    {
+     "name": "消費性產品",
+     "pct": 46
+    },
+    {
+     "name": "車用",
+     "pct": 35
+    },
+    {
+     "name": "居家安防",
+     "pct": 10
+    },
+    {
+     "name": "其他",
+     "pct": 9
+    }
+   ],
+   "mix_note": "未查到 2026 年比重。「其他」為餘額推算。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-07-17",
+     "url": "https://blog.fugle.tw/post/earnings-call-6695-2026-07-17"
+    }
+   ]
+  },
+  "6243": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前三季・產品別",
+   "product_mix": [
+    {
+     "name": "嵌入式控制器 EC",
+     "pct": 50.5
+    },
+    {
+     "name": "電競 MCU",
+     "pct": 49.1
+    },
+    {
+     "name": "無人機相關",
+     "pct": 0.4
+    }
+   ],
+   "mix_note": null,
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-12-21",
+     "url": "https://blog.fugle.tw/post/earnings-call-6243-2026-12-21"
+    }
+   ]
+  },
+  "6770": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・產品別",
+   "product_mix": [
+    {
+     "name": "DRAM",
+     "pct": 55
+    },
+    {
+     "name": "電源管理 IC",
+     "pct": 14
+    },
+    {
+     "name": "分離式元件",
+     "pct": 11
+    },
+    {
+     "name": "高壓驅動",
+     "pct": 6
+    },
+    {
+     "name": "Flash",
+     "pct": 6
+    },
+    {
+     "name": "嵌入式邏輯",
+     "pct": 4
+    },
+    {
+     "name": "3D AI Foundry",
+     "pct": 1.4
+    },
+    {
+     "name": "CIS",
+     "pct": 1
+    },
+    {
+     "name": "其他",
+     "pct": 1.6
+    }
+   ],
+   "mix_note": "「其他」為餘額推算。",
+   "sources": [
+    {
+     "title": "股感 Q3 法說會重點",
+     "url": "https://www.stockfeel.com.tw/%E5%8A%9B%E7%A9%8D%E9%9B%BB-6770-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    }
+   ]
+  },
+  "4967": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前三季・產品別",
+   "product_mix": [
+    {
+     "name": "DRAM",
+     "pct": 83.63
+    },
+    {
+     "name": "NAND Flash",
+     "pct": 13.68
+    },
+    {
+     "name": "其他",
+     "pct": 2.69
+    }
+   ],
+   "mix_note": "市場別：B2B 64.6%、B2C 35.4%。",
+   "sources": [
+    {
+     "title": "股感 Q3 法說會重點",
+     "url": "https://www.stockfeel.com.tw/%E5%8D%81%E9%8A%93-4967-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    }
+   ]
+  },
+  "5443": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 上半年・合併營收",
+   "product_mix": [
+    {
+     "name": "半導體",
+     "pct": 87
+    },
+    {
+     "name": "非半導體",
+     "pct": 13
+    }
+   ],
+   "mix_note": "「非半導體」為餘額推算。半導體營收內：先進封裝 61%、晶圓再生 20%、PMIC 19%。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-08-12",
+     "url": "https://blog.fugle.tw/post/earnings-call-5443-2026-08-12"
+    }
+   ]
+  },
+  "8150": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q2・產品別",
+   "product_mix": [
+    {
+     "name": "Flash",
+     "pct": 29.5
+    },
+    {
+     "name": "DRAM／SRAM",
+     "pct": 21.5
+    },
+    {
+     "name": "金凸塊",
+     "pct": 21.1
+    },
+    {
+     "name": "驅動 IC",
+     "pct": 18.1
+    },
+    {
+     "name": "邏輯與混合訊號",
+     "pct": 9.8
+    }
+   ],
+   "mix_note": "2026 Q3 僅查到記憶體占 51%，其餘細項未查到。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-08-11",
+     "url": "https://blog.fugle.tw/post/earnings-call-8150-2026-08-11"
+    },
+    {
+     "title": "旺得富理財網",
+     "url": "https://wantrich.chinatimes.com/news/20261111900401-420101"
+    }
+   ]
+  },
+  "8046": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q1・應用別",
+   "product_mix": [
+    {
+     "name": "網路通訊",
+     "pct": 49
+    },
+    {
+     "name": "PC 與消費性電子",
+     "pct": 29
+    },
+    {
+     "name": "AI 與 HPC",
+     "pct": 16
+    },
+    {
+     "name": "車用電子",
+     "pct": 6
+    }
+   ],
+   "mix_note": "產品別：ABF 載板約 60%，ABF 與 BT 合計約 90%。未查到更新一季的完整比重。",
+   "sources": [
+    {
+     "title": "方格子 南電 6/12 法說會整理",
+     "url": "https://vocus.cc/article/6a2bfbc1fd89780001958938"
+    }
+   ]
+  },
+  "1815": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前三季・應用別",
+   "product_mix": [
+    {
+     "name": "網通與高階伺服器／交換器",
+     "pct": 54
+    },
+    {
+     "name": "工業級",
+     "pct": 19
+    },
+    {
+     "name": "消費性 3C",
+     "pct": 14
+    },
+    {
+     "name": "低軌衛星",
+     "pct": 12
+    },
+    {
+     "name": "汽車",
+     "pct": 1
+    }
+   ],
+   "mix_note": "玻纖布占營收：前三季 71%、Q3 單季 74%。",
+   "sources": [
+    {
+     "title": "股感 Q3 法說會重點",
+     "url": "https://www.stockfeel.com.tw/%E5%AF%8C%E5%96%AC-1815-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    }
+   ]
+  },
+  "8021": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q1・產品別",
+   "product_mix": [
+    {
+     "name": "PCB 鑽針",
+     "pct": 67.4
+    },
+    {
+     "name": "鑽孔服務",
+     "pct": 32.6
+    }
+   ],
+   "mix_note": "數字來自網站以 AI 整理的法說會摘要，未能核對公司簡報原文。",
+   "sources": [
+    {
+     "title": "散戶鬥嘴鼓 尖點法說會",
+     "url": "https://poorstock.com/earningcall/8021"
+    }
+   ]
+  },
+  "6451": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前三季・產品別",
+   "product_mix": [
+    {
+     "name": "高速光纖收發模組",
+     "pct": 59
+    },
+    {
+     "name": "SiP 與感測器",
+     "pct": 35
+    },
+    {
+     "name": "電源管理模組",
+     "pct": 6
+    }
+   ],
+   "mix_note": null,
+   "sources": [
+    {
+     "title": "股感 Q3 法說會重點",
+     "url": "https://www.stockfeel.com.tw/%E8%A8%8A%E8%8A%AF-ky-6451-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    }
+   ]
+  },
+  "3017": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前三季・產品別",
+   "product_mix": [
+    {
+     "name": "散熱",
+     "pct": 65
+    },
+    {
+     "name": "機箱",
+     "pct": 19
+    },
+    {
+     "name": "其他",
+     "pct": 16
+    }
+   ],
+   "mix_note": "「其他」為餘額推算。",
+   "sources": [
+    {
+     "title": "優分析",
+     "url": "https://uanalyze.com.tw/articles/8959258915"
+    }
+   ]
+  },
+  "3324": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・應用別",
+   "product_mix": [
+    {
+     "name": "伺服器水冷",
+     "pct": 62
+    },
+    {
+     "name": "伺服器氣冷",
+     "pct": 19
+    },
+    {
+     "name": "PC",
+     "pct": 14
+    },
+    {
+     "name": "顯示卡",
+     "pct": 4
+    },
+    {
+     "name": "其他",
+     "pct": 1
+    }
+   ],
+   "mix_note": null,
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-20",
+     "url": "https://blog.fugle.tw/post/earnings-call-3324-2026-11-20"
+    }
+   ]
+  },
+  "4938": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・產品別",
+   "product_mix": [
+    {
+     "name": "通訊產品",
+     "pct": 58
+    },
+    {
+     "name": "資訊產品",
+     "pct": 21
+    },
+    {
+     "name": "消費性電子",
+     "pct": 5
+    },
+    {
+     "name": "其他",
+     "pct": 16
+    }
+   ],
+   "mix_note": "「其他」為餘額推算。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-12",
+     "url": "https://blog.fugle.tw/post/earnings-call-4938-2026-11-12"
+    }
+   ]
+  },
+  "6263": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前 7 月・產品別",
+   "product_mix": [
+    {
+     "name": "工業級網路設備",
+     "pct": 54.5
+    },
+    {
+     "name": "乙太網路供電 PoE",
+     "pct": 17
+    },
+    {
+     "name": "光纖網路設備",
+     "pct": 13.1
+    },
+    {
+     "name": "網路交換器",
+     "pct": 9.2
+    },
+    {
+     "name": "其他",
+     "pct": 6.2
+    }
+   ],
+   "mix_note": null,
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-08-12",
+     "url": "https://blog.fugle.tw/post/earnings-call-6263-2026-08-12"
+    }
+   ]
+  },
+  "3380": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前三季・產品別",
+   "product_mix": [
+    {
+     "name": "無線寬頻網路",
+     "pct": 40
+    },
+    {
+     "name": "區域都會網路（交換器）",
+     "pct": 36
+    },
+    {
+     "name": "數位多媒體暨行動方案",
+     "pct": 6
+    },
+    {
+     "name": "其他",
+     "pct": 18
+    }
+   ],
+   "mix_note": null,
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-26",
+     "url": "https://blog.fugle.tw/post/earnings-call-3380-2026-11-26"
+    }
+   ]
+  },
+  "4906": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q1・產品別",
+   "product_mix": [
+    {
+     "name": "家庭聯網",
+     "pct": 46
+    },
+    {
+     "name": "整合型產品",
+     "pct": 22
+    },
+    {
+     "name": "Wi-Fi 模組",
+     "pct": 11
+    },
+    {
+     "name": "電信基礎建設",
+     "pct": 4
+    },
+    {
+     "name": "其他",
+     "pct": 17
+    }
+   ],
+   "mix_note": "未查到更新一季的比重。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-05-29",
+     "url": "https://blog.fugle.tw/post/earnings-call-4906-2026-05-29"
+    }
+   ]
+  },
+  "3481": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・應用別",
+   "product_mix": [
+    {
+     "name": "車用",
+     "pct": 40
+    },
+    {
+     "name": "電視",
+     "pct": 28
+    },
+    {
+     "name": "手機及商用",
+     "pct": 16
+    },
+    {
+     "name": "可攜式電腦",
+     "pct": 13
+    },
+    {
+     "name": "桌上型螢幕",
+     "pct": 3
+    }
+   ],
+   "mix_note": null,
+   "sources": [
+    {
+     "title": "旺得富理財網",
+     "url": "https://wantrich.chinatimes.com/news/20261113900252-420101"
+    }
+   ]
+  },
+  "6116": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・尺寸別",
+   "product_mix": [
+    {
+     "name": "6.06～10.4 吋",
+     "pct": 68
+    },
+    {
+     "name": "小於 6 吋",
+     "pct": 18
+    },
+    {
+     "name": "大於 11 吋",
+     "pct": 14
+    }
+   ],
+   "mix_note": "6.06～10.4 吋以車載應用為最大宗。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-13",
+     "url": "https://blog.fugle.tw/post/earnings-call-6116-2026-11-13"
+    }
+   ]
+  },
+  "2480": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前三季・產品別",
+   "product_mix": [
+    {
+     "name": "諮詢與維修服務",
+     "pct": 26
+    },
+    {
+     "name": "儲存設備",
+     "pct": 21
+    },
+    {
+     "name": "電腦軟體",
+     "pct": 19
+    },
+    {
+     "name": "網路產品",
+     "pct": 17
+    },
+    {
+     "name": "其他",
+     "pct": 17
+    }
+   ],
+   "mix_note": "「其他」為餘額推算。客戶產業別：電子（含半導體）48%、政府教育軍事 15%、電信 12%。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-10",
+     "url": "https://blog.fugle.tw/post/earnings-call-2480-2026-11-10"
+    }
+   ]
+  },
+  "6811": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q1・產品線",
+   "product_mix": [
+    {
+     "name": "雲端及大量軟體服務",
+     "pct": 68
+    },
+    {
+     "name": "應用開發及其他軟體服務",
+     "pct": 17
+    },
+    {
+     "name": "加值產品（資安、備份）",
+     "pct": 15
+    }
+   ],
+   "mix_note": "未查到更新一季的比重。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-06-12",
+     "url": "https://blog.fugle.tw/post/earnings-call-6811-2026-06-12"
+    }
+   ]
+  },
+  "3147": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2025 全年・產品別",
+   "product_mix": [
+    {
+     "name": "主機伺服器",
+     "pct": 57
+    },
+    {
+     "name": "基礎建設軟硬體",
+     "pct": 24
+    },
+    {
+     "name": "顧問服務",
+     "pct": 10
+    },
+    {
+     "name": "解決方案",
+     "pct": 5
+    },
+    {
+     "name": "資安雲端",
+     "pct": 4
+    }
+   ],
+   "mix_note": "2026 Q1 主機伺服器占 63%，其餘細項未查到。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-04-22",
+     "url": "https://blog.fugle.tw/post/earnings-call-3147-2026-04-22"
+    }
+   ]
+  },
+  "6113": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前三季・產品別",
+   "product_mix": [
+    {
+     "name": "網路通訊類",
+     "pct": 52
+    },
+    {
+     "name": "MCU",
+     "pct": 31
+    },
+    {
+     "name": "其他",
+     "pct": 17
+    }
+   ],
+   "mix_note": "「其他」為餘額推算。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-26",
+     "url": "https://blog.fugle.tw/post/earnings-call-6113-2026-11-26"
+    }
+   ]
+  },
+  "6538": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・產品別",
+   "product_mix": [
+    {
+     "name": "太陽能電池印刷用網版",
+     "pct": 91
+    },
+    {
+     "name": "耗材",
+     "pct": 7
+    },
+    {
+     "name": "非太陽能網版",
+     "pct": 2
+    }
+   ],
+   "mix_note": null,
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-17",
+     "url": "https://blog.fugle.tw/post/earnings-call-6538-2026-11-17"
+    }
+   ]
+  },
+  "1605": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q2・事業別",
+   "product_mix": [
+    {
+     "name": "不鏽鋼",
+     "pct": 51
+    },
+    {
+     "name": "電線電纜",
+     "pct": 28
+    },
+    {
+     "name": "資源",
+     "pct": 19
+    },
+    {
+     "name": "其他",
+     "pct": 2
+    }
+   ],
+   "mix_note": "「其他」為餘額推算。各項為約數。Q3 電線電纜營收 141.56 億元，占總營收 462.28 億元約 31%（自行計算），其他事業未查到。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-08-07",
+     "url": "https://blog.fugle.tw/post/earnings-call-1605-2026-08-07"
+    },
+    {
+     "title": "旺得富理財網",
+     "url": "https://wantrich.chinatimes.com/news/20261110900266-420101"
+    }
+   ]
+  },
+  "5309": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 上半年・產品別",
+   "product_mix": [
+    {
+     "name": "胎壓偵測系統 TPMS",
+     "pct": 46
+    },
+    {
+     "name": "工業電腦（含無人機）",
+     "pct": 38
+    },
+    {
+     "name": "AI 資料中心能源系統及其他",
+     "pct": 16
+    }
+   ],
+   "mix_note": null,
+   "sources": [
+    {
+     "title": "股感 Q3 法說會重點",
+     "url": "https://www.stockfeel.com.tw/%E7%B3%BB%E7%B5%B1%E9%9B%BB-5309-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    }
+   ]
+  },
+  "3443": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・業務別",
+   "product_mix": [
+    {
+     "name": "Turnkey（量產）",
+     "pct": 90
+    },
+    {
+     "name": "其他（含 NRE）",
+     "pct": 10
+    }
+   ],
+   "mix_note": "Turnkey 為約數，「其他」為餘額推算。7 奈米以下製程占 68%（報導未註明期間）。",
+   "sources": [
+    {
+     "title": "旺得富理財網",
+     "url": "https://wantrich.chinatimes.com/news/20261102900280-420101"
+    }
+   ]
+  },
+  "3661": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3・應用別",
+   "product_mix": [
+    {
+     "name": "HPC",
+     "pct": 87
+    },
+    {
+     "name": "其他",
+     "pct": 13
+    }
+   ],
+   "mix_note": "「其他」為餘額推算。製程別：3 奈米及 2 奈米等先進製程占 80%。地區別：北美 84%。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-06",
+     "url": "https://blog.fugle.tw/post/earnings-call-3661-2026-11-06"
+    }
+   ]
+  },
+  "6488": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "未查到公司揭露的產品或尺寸別比重。",
+   "sources": [
+    {
+     "title": "股感 Q3 法說會重點",
+     "url": "https://www.stockfeel.com.tw/%E7%92%B0%E7%90%83%E6%99%B6-6488-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    }
+   ]
+  },
+  "3532": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "公司在 11/26 法說會表示不揭露 8 吋與 12 吋的營收占比。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-26",
+     "url": "https://blog.fugle.tw/post/earnings-call-3532-2026-11-26"
+    }
+   ]
+  },
+  "6462": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "期間未標示的資料：生物辨識感測 IC 43.4%、資訊及消費性週邊控制 IC 23.6%、NRE 及 ASIC 晶圓 15.1%。",
+   "sources": [
+    {
+     "title": "股感 公司財務資料（未標期間）",
+     "url": "https://www.stockfeel.com.tw/financial/?stock=6462"
+    }
+   ]
+  },
+  "6684": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "期間未標示的資料：積體電路 99.2%、矽智財 0.8%。應用別未查到。",
+   "sources": [
+    {
+     "title": "股感 公司財務資料（未標期間）",
+     "url": "https://www.stockfeel.com.tw/financial/?stock=6684"
+    }
+   ]
+  },
+  "2408": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3",
+   "product_mix": [],
+   "mix_note": "僅有約數：DDR4 與低功耗 DDR4 超過 60%、DDR5 約 10%、DDR3 及其他約 30%。應用別：AI 基礎設施與伺服器超過 20%、消費性約 80%。",
+   "sources": [
+    {
+     "title": "股感 Q3 法說會重點",
+     "url": "https://www.stockfeel.com.tw/%E5%8D%97%E4%BA%9E%E7%A7%91-2408-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    }
+   ]
+  },
+  "8299": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3",
+   "product_mix": [],
+   "mix_note": "AI 生態系模組（公司自訂分類，含企業級 SSD、開機碟等）占 57%，10 月升至 65%。其餘品項未查到。",
+   "sources": [
+    {
+     "title": "財報狗 群聯 Q3 法說會",
+     "url": "https://statementdog.com/analysis/8299/earnings-calls/249"
+    }
+   ]
+  },
+  "8271": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "工控應用約七成、消費應用約三成（8 月法說會說法，未標示期間）。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-08-27",
+     "url": "https://blog.fugle.tw/post/earnings-call-8271-2026-08-27"
+    }
+   ]
+  },
+  "6640": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "2026 年 1～11 月先進封裝占營收超過 90%（12/8 法說會）。其餘未查到。",
+   "sources": [
+    {
+     "title": "Wistock 均華等聯合法說會",
+     "url": "https://blog.wistock.ai/investor-conference/6640-investor-conference-2026-q3/"
+    }
+   ]
+  },
+  "2467": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 上半年",
+   "product_mix": [],
+   "mix_note": "先進封裝 46%、先進 PCB 24%；同一來源另稱 PCB 與載板相關約 46%，口徑不一致，故不列比重圖。1～11 月先進封裝與先進 PCB 合計 73%。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-08-12",
+     "url": "https://blog.fugle.tw/post/earnings-call-2467-2026-08-12"
+    },
+    {
+     "title": "Wistock 聯合法說會",
+     "url": "https://blog.wistock.ai/investor-conference/6640-investor-conference-2026-q3/"
+    }
+   ]
+  },
+  "8064": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2025",
+   "product_mix": [],
+   "mix_note": "半導體與先進封裝約 17%、面板相關約 29%，其餘未查到。另：2026 年 10 月底的半導體及封裝 53% 是「在手訂單」占比，不是營收。",
+   "sources": [
+    {
+     "title": "財報狗 東捷",
+     "url": "https://statementdog.com/news/17550"
+    },
+    {
+     "title": "旺得富理財網",
+     "url": "https://wantrich.chinatimes.com/news/20261210900311-420101"
+    }
+   ]
+  },
+  "6706": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "設備與測試代工約各占一半（12/28 法說會說法，未標示期間）。",
+   "sources": [
+    {
+     "title": "Wistock 惠特法說會",
+     "url": "https://blog.wistock.ai/investor-conference/6706-investor-conference-2026-q3/"
+    }
+   ]
+  },
+  "6223": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "期間未標示的資料：探針卡 55.52%、半導體設備 28.17%。探針卡營收中，2026 年 AI 與 HPC 約 6 成、網通約 2 成。",
+   "sources": [
+    {
+     "title": "理財周刊 旺矽",
+     "url": "https://www.moneyweekly.com.tw/_Article?AID=268272"
+    },
+    {
+     "title": "自由財經 旺矽 11/16 法說會",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5642826"
+    }
+   ]
+  },
+  "7856": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 上半年",
+   "product_mix": [],
+   "mix_note": "半導體設備與客製化產品占 52%（2025 年為 31%）。探針卡與工程服務的占比未查到。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-08-26",
+     "url": "https://blog.fugle.tw/post/earnings-call-7856-2026-08-26"
+    }
+   ]
+  },
+  "2313": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3",
+   "product_mix": [],
+   "mix_note": "僅查到部分應用別：航太 22%、手機 18%、資料中心 10%、SMT 8%，合計 58%，其餘未列出。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-27",
+     "url": "https://blog.fugle.tw/post/earnings-call-2313-2026-11-27"
+    }
+   ]
+  },
+  "8358": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "HVLP3 與 HVLP4 高階銅箔目前約占 10%～20%（同一報導前後數字不一致，非公司公告）。完整比重未查到。",
+   "sources": [
+    {
+     "title": "理財周刊 金居",
+     "url": "https://www.moneyweekly.com.tw/_Article?AID=253625"
+    }
+   ]
+  },
+  "3363": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3",
+   "product_mix": [],
+   "mix_note": "光纖跳接線（Patch cord）占 78%，其餘未查到。數字來自網站以 AI 整理的摘要，未能核對公司簡報原文。",
+   "sources": [
+    {
+     "title": "散戶鬥嘴鼓 上詮法說會",
+     "url": "https://poorstock.com/earningcall/3363"
+    }
+   ]
+  },
+  "3081": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "公司 8/12 法說會給區間：數據通訊約 80%～85%、電信約 5%～10%、其餘約 5%（未標示期間）。",
+   "sources": [
+    {
+     "title": "優分析",
+     "url": "https://uanalyze.com.tw/articles/6110153300"
+    }
+   ]
+  },
+  "3441": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2025",
+   "product_mix": [],
+   "mix_note": "車用鏡片約占 15%，其餘未查到。公司未揭露 CPO 相關營收占比。",
+   "sources": [
+    {
+     "title": "口袋學堂 聯一光",
+     "url": "https://www.pocket.tw/school/articles/7933/"
+    }
+   ]
+  },
+  "3105": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3",
+   "product_mix": [],
+   "mix_note": "公司只揭露區間：基礎設施 35%～40%、手機 PA 25%～30%、Wi-Fi 15%～20%、光電 10%～15%、其他 3%。",
+   "sources": [
+    {
+     "title": "股感 Q3 法說會重點",
+     "url": "https://www.stockfeel.com.tw/%E7%A9%A9%E6%87%8B-3105-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    }
+   ]
+  },
+  "8086": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026（媒體估計）",
+   "product_mix": [],
+   "mix_note": "手機 PA 約 70%～75%、Wi-Fi PA 約 20%～25%、無人機 Wi-Fi PA 約 6%～8%、非射頻約 7%～9%。各項可能重疊，且非公司公告。",
+   "sources": [
+    {
+     "title": "優分析",
+     "url": "https://uanalyze.com.tw/articles/1939957257"
+    }
+   ]
+  },
+  "3042": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026（公司預估）",
+   "product_mix": [],
+   "mix_note": "車用 28%、行動通訊 24%、AI 應用 16%、其他消費性約 14%、行動運算 9%、網絡通訊 9%。為全年預估，不是實際數字；2025 年車用 26%、AI 11%。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-09-10",
+     "url": "https://blog.fugle.tw/post/earnings-call-3042-2026-09-10"
+    }
+   ]
+  },
+  "6272": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2025 前三季",
+   "product_mix": [],
+   "mix_note": "DP 2.1 與 Power Dongle 約占 25%，其餘未查到。",
+   "sources": [
+    {
+     "title": "方格子 驊陞上市前業績發表會",
+     "url": "https://vocus.cc/article/69fc7664fd89780001438dcc"
+    }
+   ]
+  },
+  "3653": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前三季",
+   "product_mix": [],
+   "mix_note": "散熱產品占 76%，其餘未查到。",
+   "sources": [
+    {
+     "title": "Wistock 健策法說會",
+     "url": "https://blog.wistock.ai/investor-conference/jpc-3653-earnings-call-analysis-cooling-solutions/"
+    }
+   ]
+  },
+  "3558": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "有線網路 34%、無線網路 29%、網路運算設備 24%、伺服器與邊緣運算 3%，合計 90%（2026 年 3 月法說會，未標示期間）。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-03-20",
+     "url": "https://blog.fugle.tw/post/earnings-call-3558-2026-03-20"
+    }
+   ]
+  },
+  "3047": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 上半年",
+   "product_mix": [],
+   "mix_note": "未查到合併比重。子公司康全電訊：寬頻用戶端設備 57.6%、中繼接取設備 16.5%。母公司：企業用設備 67.1%（未標示期間）。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-09-11",
+     "url": "https://blog.fugle.tw/post/earnings-call-3047-2026-09-11"
+    }
+   ]
+  },
+  "2444": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 前三季",
+   "product_mix": [],
+   "mix_note": "網通事業部占 86.9%，光電與其他新事業的個別占比未查到。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-27",
+     "url": "https://blog.fugle.tw/post/earnings-call-2444-2026-11-27"
+    }
+   ]
+  },
+  "3504": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "車用約 15%～20%（未標示期間）；公司預估 2026 年光學元件可達約 30%。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-07-24",
+     "url": "https://blog.fugle.tw/post/earnings-call-3504-2026-07-24"
+    }
+   ]
+  },
+  "3691": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "期間未標示的資料：太陽能導電漿 93%、其他 7%，可能未反映水冷散熱與太陽能模組等新業務。",
+   "sources": [
+    {
+     "title": "股感 公司財務資料（未標期間）",
+     "url": "https://www.stockfeel.com.tw/financial/?stock=3691"
+    }
+   ]
+  },
+  "9933": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "未查到營收比重。截至 2026 年 10 月底的在建工程（不是營收）：電力 28%、泛高科技 20%。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-11-16",
+     "url": "https://blog.fugle.tw/post/earnings-call-9933-2026-11-16"
+    }
+   ]
+  },
+  "3508": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "期間未標示的資料：3C 產品加工組裝及其他約 91%、觸控模組約 9%。",
+   "sources": [
+    {
+     "title": "股感 公司財務資料（未標期間）",
+     "url": "https://www.stockfeel.com.tw/financial/?stock=3508"
+    }
+   ]
+  },
+  "5314": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "公司分為無人機系統整合與 AI 感測、健康生技兩大事業，未查到各自占比。",
+   "sources": [
+    {
+     "title": "富果 法說會備忘錄 2026-04-15",
+     "url": "https://blog.fugle.tw/post/earnings-call-5314-2026-04-15"
+    }
+   ]
+  },
+  "3006": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "未查到 DRAM 與 Flash 等產品比重。",
+   "sources": []
+  },
+  "2356": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": "2026 Q3",
+   "product_mix": [],
+   "mix_note": "伺服器占 51%～55%，首度超過筆電。其餘未查到。",
+   "sources": [
+    {
+     "title": "優分析",
+     "url": "https://uanalyze.com.tw/articles/5384659016"
+    }
+   ]
+  },
+  "3231": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "未查到可確認的完整產品比重。",
+   "sources": []
+  },
+  "6669": {
+   "conference": {
+    "date": null,
+    "note": null
+   },
+   "mix_period": null,
+   "product_mix": [],
+   "mix_note": "未查到 AI 與通用伺服器的比重；報導稱營收皆來自伺服器。",
+   "sources": [
+    {
+     "title": "理財周刊 緯穎",
+     "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/273584/"
     }
    ]
   }

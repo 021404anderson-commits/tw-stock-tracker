@@ -83,8 +83,8 @@
     {"code": "3691", "name": "碩禾", "market": "tpex", "group": "太陽能材料", "position": "上游材料｜太陽能導電漿，跨足水冷散熱與太陽能模組"},
     {"code": "1605", "name": "華新", "market": "twse", "group": "電力／工程", "position": "上游材料｜不鏽鋼、電線電纜與鎳資源"},
     {"code": "9933", "name": "中鼎", "market": "twse", "group": "電力／工程", "position": "工程服務｜電力、環保與高科技廠房統包工程"},
-    {"code": "5309", "name": "系統電", "market": "tpex", "group": "其他", "position": "下游｜汽車電子與能源管理產品"},
+    {"code": "5309", "name": "系統電", "market": "tpex", "group": "其他", "position": "下游｜胎壓偵測、工業電腦（含無人機）與 AI 資料中心能源系統"},
     {"code": "3508", "name": "位速", "market": "tpex", "group": "其他", "position": "中游｜3C 產品機殼加工組裝"},
-    {"code": "5314", "name": "世紀*", "market": "tpex", "group": "其他", "position": "其他｜登記業務多元，主力業務待確認"}
+    {"code": "5314", "name": "世紀*", "market": "tpex", "group": "其他", "position": "其他｜無人機系統整合與 AI 感測、健康生技兩大事業"}
   ]
 }
