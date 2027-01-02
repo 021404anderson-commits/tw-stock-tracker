@@ -1,6 +1,6 @@
 {
  "_說明": "法說會與產品比重，人工整理並附來源。key 為股票代號。",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": {
   "2330": {
    "conference": {
@@ -88,8 +88,8 @@
   },
   "2454": {
    "conference": {
-    "date": "2026-10-30",
-    "note": "Q3 法說會（已舉行）。下次（Q4）法說會日期尚未公布"
+    "date": "2027-01-04",
+    "note": "麥格里證券非籌資巡迴說明會（1/4–5，舊金山、洛杉磯；券商活動，非公司自辦）。前次公司自辦 Q3 法說會 2026-10-30；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・產品線別",
    "product_mix": [
@@ -111,6 +111,10 @@
     {
      "title": "淘金脈絡 Q3 法說整理",
      "url": "https://vocus.cc/article/6ae478b3fd897800019f7237"
+    },
+    {
+     "title": "MoneyDJ 聯發科訂116/1/4~5參加麥格里證舉辦之海外法說會",
+     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2384ff80-63c5-487e-bfe1-b32d4d7b98b6"
     }
    ]
   },
@@ -244,8 +248,8 @@
   },
   "2327": {
    "conference": {
-    "date": "2026-12-09",
-    "note": "凱基證券「2026年第四季凱基證券投資論壇」（券商論壇，非公司自辦，已舉行）。前次公司自辦 Q3 法說會 2026-10-29；下次（Q4）法說會日期尚未公布"
+    "date": "2027-01-06",
+    "note": "野村「Nomura CES 2027」投資人會議（1/6–7，美國拉斯維加斯；券商活動，非公司自辦）。前次公司自辦 Q3 法說會 2026-10-29；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・產品別",
    "product_mix": [
@@ -283,13 +287,17 @@
     {
      "title": "Yahoo股市 國巨*12/9參加凱基證舉辦之法說會",
      "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E5%B7%A8-12-9%E5%8F%83%E5%8A%A0%E5%87%B1%E5%9F%BA%E8%AD%89%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B3%95%E8%AA%AA%E6%9C%83-063800766.html"
+    },
+    {
+     "title": "MoneyDJ 國巨*116/1/6~7參加Nomura舉辦之海外法說會",
+     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8ee09f50-d180-42bd-942e-39a5160e121b"
     }
    ]
   },
   "2308": {
    "conference": {
-    "date": "2026-12-04",
-    "note": "中信證券法人說明會（券商論壇，說明 Q3 財報，非公司自辦，已舉行；12/1 另參加元大證論壇）。前次公司自辦 Q3 法說會 2026-10-29；下次（Q4）法說會日期尚未公布"
+    "date": "2027-01-13",
+    "note": "富邦證券海外法說會（1/13–15，香港，說明 2026 Q3 財報；券商活動，非公司自辦）。前次公司自辦 Q3 法說會 2026-10-29；下次（Q4）法說會日期尚未公布"
    },
    "mix_period": "2026 Q3・事業別",
    "product_mix": [
@@ -323,6 +331,10 @@
     {
      "title": "Yahoo股市 台達電12/4參加中信證舉辦之法說會",
      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E9%81%94%E9%9B%BB12-4%E5%8F%83%E5%8A%A0%E4%B8%AD%E4%BF%A1%E8%AD%89%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B3%95%E8%AA%AA%E6%9C%83-211600032.html"
+    },
+    {
+     "title": "MoneyDJ 台達電116/1/13~15參加富邦證舉辦之海外法說會",
+     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4f0b026e-1bc8-49b7-a529-1ff58f09e681"
     }
    ]
   },
@@ -1566,8 +1578,8 @@
   },
   "2408": {
    "conference": {
-    "date": null,
-    "note": null
+    "date": "2027-01-13",
+    "note": "Q4 法說會（公司自辦，線上，15:00，說明 2026 Q4 營運狀況）"
    },
    "mix_period": "2026 Q3",
    "product_mix": [],
@@ -1576,6 +1588,10 @@
     {
      "title": "股感 Q3 法說會重點",
      "url": "https://www.stockfeel.com.tw/%E5%8D%97%E4%BA%9E%E7%A7%91-2408-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+    },
+    {
+     "title": "MoneyDJ 南亞科訂116/1/13召開線上法說會",
+     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=df9f07d9-5bfa-4646-b81a-a07aa8b13cd0"
     }
    ]
   },
@@ -1993,8 +2009,8 @@
   },
   "2356": {
    "conference": {
-    "date": null,
-    "note": null
+    "date": "2027-01-06",
+    "note": "摩根士丹利 ELITE Asia Corporate Insights（1/6，香港）；1/15 另參加高盛 Greater China Tech AI Forum（券商活動，非公司自辦）。Q4 法說會日期尚未公布"
    },
    "mix_period": "2026 Q3",
    "product_mix": [],
@@ -2003,6 +2019,10 @@
     {
      "title": "優分析",
      "url": "https://uanalyze.com.tw/articles/5384659016"
+    },
+    {
+     "title": "MoneyDJ 英業達116/1/6、1/15參加Morgan Stanley及GS舉辦之海外法說會",
+     "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8748c2fd-6fea-41ce-944d-5fa7fd374e28"
     }
    ]
   },
